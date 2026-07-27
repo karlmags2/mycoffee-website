@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee and Go</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Login Screen -->
+<div id="loginPage" class="login-page">
+<div class="login-box animate-login">
+            
+    <h2>☕ Coffee and Go </h2>
+
+        <input type="text" id="username" placeholder="Username"><br><br>
+
+        <input type="password" id="password" placeholder="Password"><br><br>
+
+        <button onclick="login()">Login</button>
+
+        <p id="loginError" style="color:red;"></p>
+    </div>
+</div>
+
+<!-- Main Website -->
+<div id="mainPage" style="display:none;">
+
+<h1>Coffee and Go</h1>
+
+<div class="container">
+
+    <div class="products">
+     
+
+    <div class="products">
+    
+    <h2>Menu</h2>
+
+    <h3>☕ Coffee</h3>
+
+    <div class="product">
+        <img src="espresso.jpg" alt="Espresso">
+        <span>Espresso - ₱95.00</span>
+        <button onclick="addToCart('Espresso',95.00)">Add</button>
+    </div>
+
+    <div class="product">
+        <img src="americano.jpg" alt="Espresso">
+        <span>Americano - ₱110.00</span>
+        <button onclick="addToCart('Americano',110.00)">Add</button>
+    </div>
+
+    <div class="product">
+        <img src="cappuccino.jpg" alt="Espresso">
+        <span>Cappuccino - ₱140.00</span>
+        <button onclick="addToCart('Cappuccino',140.00)">Add</button>
+    </div>
+
+    <div class="product">
+        <img src="latte.jpg" alt="Espresso">
+        <span>Latte - ₱150.00</span>
+        <button onclick="addToCart('Latte',150.00)">Add</button>
+    </div>
+
+    <div class="product">
+        <img src="mocha.jpg" alt="Espresso">
+        <span>Mocha - ₱165.00</span>
+        <button onclick="addToCart('Mocha',165.00)">Add</button>
+    </div>
+
+    <div class="product">
+        <img src="caramel macchiato.jpg" alt="Espresso">
+        <span>Caramel Macchiato - ₱175.00</span>
+        <button onclick="addToCart('Caramel Macchiato',175.00)">Add</button>
+    </div>
+
+    <h3>🧋 Cold Drinks</h3>
+
+    <div class="product">
+    <img src="iced coffee.jpg" alt="Iced Coffee">
+    <span>Iced Coffee - ₱145.00</span>
+    <button onclick="addToCart('Iced Coffee',145.00)">Add</button>
+</div>
+
+<div class="product">
+    <img src="iced latte.jpg" alt="Iced Latte">
+    <span>Iced Latte - ₱160.00</span>
+    <button onclick="addToCart('Iced Latte',160.00)">Add</button>
+</div>
+
+<div class="product">
+    <img src="chocolate frappe.jpg" alt="Chocolate Frappe">
+    <span>Chocolate Frappe - ₱185.00</span>
+    <button onclick="addToCart('Chocolate Frappe',185.00)">Add</button>
+</div>
+
+<div class="product">
+    <img src="matcha frappe.jpg" alt="Matcha Frappe">
+    <span>Matcha Frappe - ₱190.00</span>
+    <button onclick="addToCart('Matcha Frappe',190.00)">Add</button>
+</div>
+
+<div class="product">
+    <img src="milktea.jpg" alt="Milk Tea">
+    <span>Milk Tea - ₱130.00</span>
+    <button onclick="addToCart('Milk Tea',130.00)">Add</button>
+</div>
+
+<h3>🍰 Desserts</h3>
+
+<div class="product">
+    <img src="cheesecake.jpg" alt="Cheesecake">
+    <span>Cheesecake - ₱160.00</span>
+    <button onclick="addToCart('Cheesecake',160.00)">Add</button>
+</div>
+
+<div class="product">
+    <img src="chocolate cake.jpg" alt="Chocolate Cake">
+    <span>Chocolate Cake - ₱155.00</span>
+    <button onclick="addToCart('Chocolate Cake',155.00)">Add</button>
+</div>
+
+<div class="product">
+    <img src="blueberry muffin.jpg" alt="Blueberry Muffin">
+    <span>Blueberry Muffin - ₱95.00</span>
+    <button onclick="addToCart('Blueberry Muffin',95.00)">Add</button>
+</div>
+
+<div class="product">
+    <img src="brownie.jpg" alt="Brownie">
+    <span>Brownie - ₱85.00</span>
+    <button onclick="addToCart('Brownie',85.00)">Add</button>
+</div>
+
+<div class="product">
+    <img src="donut.jpg" alt="Donut">
+    <span>Donut - ₱70.00</span>
+    <button onclick="addToCart('Donut',70.00)">Add</button>
+</div>
+
+<h3>🥪 Sides</h3>
+
+<div class="product">
+    <img src="ham sandwich.jpg" alt="Ham Sandwich">
+    <span>Ham Sandwich - ₱145.00</span>
+    <button onclick="addToCart('Ham Sandwich',145.00)">Add</button>
+</div>
+
+<div class="product">
+    <img src="club sandwich.jpg" alt="Club Sandwich">
+    <span>Club Sandwich - ₱180.00</span>
+    <button onclick="addToCart('Club Sandwich',180.00)">Add</button>
+</div>
+
+<div class="product">
+    <img src="french fries.jpg" alt="French Fries">
+    <span>French Fries - ₱95.00</span>
+    <button onclick="addToCart('French Fries',95.00)">Add</button>
+</div>
+
+<div class="product">
+    <img src="chicken nuggets.jpg" alt="Chicken Nuggets">
+    <span>Chicken Nuggets - ₱120.00</span>
+    <button onclick="addToCart('Chicken Nuggets',120.00)">Add</button>
+</div>
+
+<div class="product">
+    <img src="cookies.jpg" alt="Cookies">
+    <span>Cookies - ₱65.00</span>
+    <button onclick="addToCart('Cookies',65.00)">Add</button>
+</div>
+</div>
+
+    <div class="cart">
+    <h2>Cart</h2>
+
+    <table id="cartTable">
+        <thead>
+            <tr>
+                <th>Item</th>
+                <th>Price</th>
+                <th>Qty</th>
+                <th>Total</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <h3>Total: ₱<span id="total">0.00</span></h3>
+
+    <div class="payment">
+        <label>Cash Received</label><br>
+        <input type="number" id="cash" placeholder="Enter cash" onkeyup="calculateChange()">
+
+        <h3>Change: ₱<span id="change">0.00</span></h3>
+    </div>
+
+    <button onclick="checkout()">Checkout</button>
+    <button onclick="clearCart()">Clear Cart</button>
+</div>
+</div>
+
+</div> <!-- End of mainPage -->
+
+<script src="script.js"></script>
+
+<script>
+function login() {
+
+    const username = document.getElementById("username").value;
+    const password = document.getElementById("password").value;
+
+    if (username === "admin" && password === "1234") {
+
+        document.getElementById("loginPage").style.display = "none";
+        document.getElementById("mainPage").style.display = "block";
+
+    } else {
+
+        document.getElementById("loginError").innerHTML =
+            "Invalid username or password.";
+
+    }
+}
+</script>
+
+</body>
+</html>
