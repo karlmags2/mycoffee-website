@@ -1,0 +1,281 @@
+/* Login Page */
+.login-page{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:linear-gradient(135deg,#4b2e2b,#8b5e3c,#d2b48c);
+    background-size:300% 300%;
+    animation:bgMove 10s ease infinite;
+}
+
+/* Login Form */
+.login-box{
+    width:350px;
+    padding:35px;
+    background:rgba(255,255,255,.12);
+    backdrop-filter:blur(12px);
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,.35);
+    color:#fff;
+}
+
+/* Login Animation */
+.animate-login{
+    animation:loginAnimation 1.2s ease forwards,
+               floating 3s ease-in-out infinite 1.2s;
+    opacity:0;
+}
+
+/* Inputs */
+.login-box input{
+    width:90%;
+    padding:12px;
+    margin:10px 0;
+    border:none;
+    border-radius:8px;
+    outline:none;
+    font-size:16px;
+    transition:.3s;
+}
+
+.login-box input:focus{
+    transform:scale(1.03);
+    box-shadow:0 0 12px rgba(255,255,255,.6);
+}
+
+/* Button */
+.login-box button{
+    width:95%;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    background:#6f4e37;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.login-box button:hover{
+    transform:translateY(-3px);
+    background:#8b5e3c;
+    box-shadow:0 8px 20px rgba(0,0,0,.3);
+}
+
+/* Fade + Slide */
+@keyframes loginAnimation{
+    0%{
+        opacity:0;
+        transform:translateY(-60px) scale(.8);
+    }
+    60%{
+        opacity:1;
+        transform:translateY(15px) scale(1.03);
+    }
+    100%{
+        opacity:1;
+        transform:translateY(0) scale(1);
+    }
+}
+
+/* Floating Effect */
+@keyframes floating{
+    0%,100%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-8px);
+    }
+}
+
+/* Animated Background */
+@keyframes bgMove{
+    0%{
+        background-position:0% 50%;
+    }
+    50%{
+        background-position:100% 50%;
+    }
+    100%{
+        background-position:0% 50%;
+    }
+}
+body{
+    font-family: Arial, sans-serif;
+    background:#070707;
+    margin:20px;
+}
+
+h1{
+    text-align:center;
+    color: #f5f0f0;
+}
+
+.container{
+    display:flex;
+    gap:20px;
+}
+
+.products,.cart{
+    background:rgb(243, 235, 235);
+    padding:20px;
+    border-radius:10px;
+    flex:1;
+    box-shadow:0 0 10px rgba(0,0,0,.1);
+}
+
+.product{
+    display:flex;
+    justify-content:space-between;
+    margin:10px 0;
+}
+
+button{
+    background:#28a745;
+    color:white;
+    border:none;
+    padding:8px 15px;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+button:hover{
+    background:#218838;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th,td{
+    border-bottom:1px solid #ddd;
+    padding:8px;
+    text-align:left;
+}
+table button{
+    padding:5px 10px;
+    margin:2px;
+    cursor:pointer;
+}
+
+.payment{
+    margin-top:20px;
+}
+
+.payment input{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    margin-bottom:10px;
+}
+
+.cart button{
+    margin:5px;
+}
+.product {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.product img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.product span {
+    flex: 1;
+    font-weight: bold;
+}
+
+.product button {
+    padding: 8px 15px;
+    background: #1ec508;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.product button:hover {
+    background: #1af106;
+}
+.coffee-bg {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.coffee-bg span {
+    position: absolute;
+    font-size: 35px;
+    bottom: -60px;
+    animation: floatCoffee 12s linear infinite;
+    opacity: .35;
+}
+
+.coffee-bg span:nth-child(1) {
+    left: 10%;
+    animation-duration: 10s;
+}
+
+.coffee-bg span:nth-child(2) {
+    left: 25%;
+    animation-duration: 14s;
+}
+
+.coffee-bg span:nth-child(3) {
+    left: 45%;
+    animation-duration: 11s;
+}
+
+.coffee-bg span:nth-child(4) {
+    left: 65%;
+    animation-duration: 15s;
+}
+
+.coffee-bg span:nth-child(5) {
+    left: 80%;
+    animation-duration: 12s;
+}
+
+.coffee-bg span:nth-child(6) {
+    left: 92%;
+    animation-duration: 13s;
+}
+
+@keyframes floatCoffee {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+    20% {
+        opacity: .4;
+    }
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+@keyframes loginSuccess{
+    0%{
+        opacity:1;
+        transform:scale(1);
+    }
+    100%{
+        opacity:0;
+        transform:scale(1.2) rotate(5deg);
+    }
+}
